@@ -1,0 +1,10 @@
+{
+  "name": "peopleapp-rss",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "dayjs": "^1.11.10",
+    "node-fetch": "^3.3.2",
+    "rss": "^1.2.2"
+  }
+}
